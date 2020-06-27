@@ -1,0 +1,14 @@
+***
+#  _BIENVENIDOS AL PROYECTO_INTEGRADOR-56_ 
+## _TEMA: ESTADÍSTICA HOSPITALARIA CAMAS_ 
+## _INTEGRANTES:_ 
+## _ESTACIO JEFFERSON_
+## _NAVAS JEFRY_
+## _YUNGA JOEL_
+
+***
+image::https://www.google.com/search?q=universidad+politecnica+salesiana&sxsrf=ALeKk03QY-2JSOkBcoGTKNhladzwQ_7FIA:1593283742297&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjwnPG71KLqAhXmdN8KHQ4oDUAQ_AUoAXoECB4QAw&biw=1366&bih=657#imgrc=EjZnmpWv7o4PjM[Universidad Politécnica Salesiana]
+***
+#  _RESUMEN_
+### La base de datos de Camas Hospitalaias está compuesta de registros, que correspode a la utilización de camas de dotación normal y camas disponibles reportados por los establecimientos de salud en el año de estudio y de 51 variables.
+***
