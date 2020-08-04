@@ -18,12 +18,14 @@
 #  _LISTADO DE CONTENIDO_
 
 
-  * [Como utilizar la aplicación web](https://github.com/JoelYunga/PROYECTO_INTEGRADOR-56/wiki/Como-utilizar-el-programa).
+  * https://github.com/JoelYunga/PROYECTO_INTEGRADOR-56/wiki/Como-utilizar-el-programa[Como utilizar la aplicación web].
 
 #  _PROGRAMAS UTILIZADOS_
-  * [Libreria Java](https://jdbc.postgresql.org/download.html).
-  * [Pentaho Data Integration](https://www.hitachivantara.com/en-us/products/data-management-analytics/pentaho-platform/pentaho-data-integration.html).
-  * [Eclipse](https://www.eclipse.org/downloads/).
+-----------
+
+    * [Libreria Java](https://jdbc.postgresql.org/download.html).
+    * [Pentaho Data Integration](https://www.hitachivantara.com/en-us/products/data-management-analytics/pentaho-platform/pentaho-data-integration.html).
+    * [Eclipse](https://www.eclipse.org/downloads/).
 ***
 
 #  _ACERCA DE_
