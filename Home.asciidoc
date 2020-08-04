@@ -18,7 +18,7 @@
 #  _LISTADO DE CONTENIDO_
 
 
-***[Como utilizar la aplicación web](https://github.com/JoelYunga/PROYECTO_INTEGRADOR-56/wiki/Como-utilizar-el-programa).
+  * [Como utilizar la aplicación web](https://github.com/JoelYunga/PROYECTO_INTEGRADOR-56/wiki/Como-utilizar-el-programa).
 
 #  _PROGRAMAS UTILIZADOS_
   * [Libreria Java](https://jdbc.postgresql.org/download.html).
