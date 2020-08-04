@@ -18,7 +18,9 @@
 #  _LISTADO DE CONTENIDO_
 
 
-  * https://github.com/JoelYunga/PROYECTO_INTEGRADOR-56/wiki/Como-utilizar-el-programa[Como utilizar la aplicación web].
+  * https://github.com/JoelYunga/PROYECTO_INTEGRADOR-56/wiki/Como-utilizar-el-programa[¿Como utilizar la aplicación web?].
+  * https://github.com/JoelYunga/PROYECTO_INTEGRADOR-56/wiki/Informaci%C3%B3n-B%C3%A1sica-sobre-el-dise%C3%B1o-del-programa[Informacion Basica sobre el diseño del programa].
+  * https://github.com/JoelYunga/PROYECTO_INTEGRADOR-56/wiki/Principios-Basicos-utilizados-para-la-creacion-de-la-Pagina-Web[Principios básicos utilizados para la creación del programa].
 
 #  _PROGRAMAS UTILIZADOS_
 -----------
