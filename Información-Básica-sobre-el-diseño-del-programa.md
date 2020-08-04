@@ -21,3 +21,22 @@
 * Basado exclusivamente en el lenguaje de ESPAÑOL
 
 ***
+#  _CRÉDITOS_
+ UNIVERSIDAD POLITÉCNICA SALESIANA 
+ PROYECTO INTEGRADOR
+ 5TO NIVEL
+ MATERIAS: 
+ * FUNDAMENTOS DE BASE DE DATOS
+    - ING. RICARDO ALBARRACIN 
+ * SOFTWARE LIBRE
+    - ING. RODRIGO TUFIÑO  
+ * SISTEMAS DE INFORMACIÓN
+    - ING. PATSY PRIETO 
+
+ INTEGRANTES:
+ * Estacio Jefferson
+ * Navas Jefry
+ * Yunga Joel
+
+***
+
