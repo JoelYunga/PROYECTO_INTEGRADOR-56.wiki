@@ -18,10 +18,10 @@
 
 ***
 #  _RESUMEN_
-### La base de datos de Camas Hospitalaias está compuesta de registros, que correspode a la utilización de camas de dotación normal y camas disponibles reportados por los establecimientos de salud en el año de estudio y de 51 variables.
+### La base de datos de Camas Hospitalaias está compuesta de registros, que correspode a la utilización de camas de dotación normal y camas disponibles reportados por los establecimientos de salud en los años de estudio.
 ***
 #  _DESCRIPCIÓN_
-### Las Estadísticas Hospitalarias Camas 2018 presentan información estadística sobre la utilización de camas de dotación normal y camas disponibles en los establecimientos de salud públicos y privados del país con internación. La estadística tiene una cobertura a nivel nacional, provincial, cantonal y parroquial. La recolección de la información se la realiza  anualmente. 
+### Las Estadísticas Hospitalarias Camas 2017 y 2018 presentan información estadística sobre la utilización de camas de dotación normal y camas disponibles en los establecimientos de salud públicos y privados del país con internación. La estadística tiene una cobertura a nivel nacional, provincial y cantonal. La recolección de la información se la realiza  anualmente. 
 
 ***
 
