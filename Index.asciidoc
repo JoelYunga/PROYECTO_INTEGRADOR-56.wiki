@@ -23,7 +23,6 @@
   * https://github.com/JoelYunga/PROYECTO_INTEGRADOR-56/wiki/Principios-Basicos-utilizados-para-la-creacion-de-la-Pagina-Web[Principios básicos utilizados para la creación del programa].
 
 #  _PROGRAMAS UTILIZADOS_
------------
 
     * [Libreria Java](https://jdbc.postgresql.org/download.html).
     * [Pentaho Data Integration](https://www.hitachivantara.com/en-us/products/data-management-analytics/pentaho-platform/pentaho-data-integration.html).
@@ -45,12 +44,6 @@
 
 ### Para esos programas recomendamos la Licencia Apache 2.0. Se trata de una licencia de software laxa (sin copyleft) que contiene cláusulas para evitar que contribuidores y distribuidores sean demandados por violación de patentes.
 
-***
-
-#  _REFERENCIAS_
-* https://jdbc.postgresql.org/download.html
-* https://www.hitachivantara.com/en-us/products/data-management-analytics/pentaho-platform/pentaho-data-integration.html
-* https://www.ecuadorencifras.gob.ec/institucional/home/
 ***
 
 #  _CRÉDITOS_
