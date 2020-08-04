@@ -20,3 +20,23 @@ A menudo en trabajos colaborativos ocurre la redundancia y repetición de códig
 Este principio va de la mano con el principio KISS, y nos advierte sobre escribir código de la forma más general, para «anticipar cambios futuros» , la intención es buena, pero en la mayoría de los casos suele ser código inútil.
 
 ***
+***
+#  _CRÉDITOS_
+ UNIVERSIDAD POLITÉCNICA SALESIANA 
+ PROYECTO INTEGRADOR
+ 5TO NIVEL
+ MATERIAS: 
+ * FUNDAMENTOS DE BASE DE DATOS
+    - ING. RICARDO ALBARRACIN 
+ * SOFTWARE LIBRE
+    - ING. RODRIGO TUFIÑO  
+ * SISTEMAS DE INFORMACIÓN
+    - ING. PATSY PRIETO 
+
+ INTEGRANTES:
+ * Estacio Jefferson
+ * Navas Jefry
+ * Yunga Joel
+
+***
+
