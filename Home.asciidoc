@@ -15,6 +15,10 @@
 ### Las Estadísticas Hospitalarias Camas 2018 presentan información estadística sobre la utilización de camas de dotación normal y camas disponibles en los establecimientos de salud públicos y privados del país con internación. La estadística tiene una cobertura a nivel nacional, provincial, cantonal y parroquial. La recolección de la información se la realiza  anualmente. 
 
 ***
+#  _LISTADO DE CONTENIDO_
+
+
+***[Como utilizar la aplicación web](https://github.com/JoelYunga/PROYECTO_INTEGRADOR-56/wiki/Como-utilizar-el-programa).
 
 #  _PROGRAMAS UTILIZADOS_
   * [Libreria Java](https://jdbc.postgresql.org/download.html).
