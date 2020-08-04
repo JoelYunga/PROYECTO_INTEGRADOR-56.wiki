@@ -1,0 +1,8 @@
+***
+#  _Como utilizar el programa_ 
+
+## _Entrar a la pagina del invitado_
+
+image::file:///C:/Users/HP/Desktop/28829bcb-4b6d-4da0-a2be-b1cf43605ec1.jpg[Iniciar Sesion]
+
+***
