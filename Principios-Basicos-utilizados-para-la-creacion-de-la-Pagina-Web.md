@@ -1,23 +1,22 @@
 ***
-#  _Información Básica sobre el diseño del programa_ 
+#  _Principios Basicos utilizados para la creacion de la Pagina Web_ 
 
-## _TIPOGRAFÍA_
+Pasando a nuestro foco principal, existen una serie de principios que todo desarrollador debe conocer si quiere ser eficiente y productivo:
 
-* Existe una amplia diversidad en el tipo de letras. Las más usadas son 3: Arial,Verdana y Helvetica
-* Es en gran parte su seña de identidad y se combina con un estilo de botones y colores bien definido.
-* Se apoya en la simplicidad, controlada pero no aburrida. Justo lo necesario para encantar al usuario.
+* KISS: Keep It Simple, stupid(Mantenlo simple)
+* DRY: Don’t repeat yourself (No trabajes doble)
+* YAGNI: You aren’t gonna need it(SI no lo necesitas no lo uses)
 
-## _COLORES_
+El primero que notamos en la lista con un nombre un poco chocante, también conocido como ley de parsimonia.(Puede ser aplicado a distintas aréas)
 
-* Compuesto de unos significativos colores reservados que no indican mucho.
-* Como parte de un sistema cromático, el uso consistente, consciente y vinculado al contexto donde se aplica, es lo que lo llena de significado para el usuario.
-* Rojo: Para errores y alertas importantes.
+#  _El principio KISS_
+Establece que la mayoría de sistemas funcionan mejor si se mantienen simples que si se hacen complejos; por ello, la simplicidad debe ser mantenida como un objetivo clave del diseño, y cualquier complejidad innecesaria debe ser evitada.
+En resumidas cuentas nos advierte del riesgo de escribir código de forma muy general, debemos escribir código de una manera directa, concentrando nuestras energías en una solución particular que resuelve el problema en cuestión.
 
-## _LENGUAJE_
+#  _Don’t repeat yourself (DRY)_
+A menudo en trabajos colaborativos ocurre la redundancia y repetición de código, debido a la falta de comunicación y carencia de especificaciones de diseño. Esto puede causar ciertos problemas sutiles y otros no tanto, que luego dificultaran los cambios y mantener la consistencia. Si seguimos este principio en todas las etapas del desarrollo mantendremos la consistencia y evitaremos esfuerzos adicionales.
 
-* Desarrollado sin tecnicismos, es decir, únicamente con palabras comprensibles para cualquier usuario.
-* Amigable con el usuario ya que los mensajes de error y/o advertencias son muy claros para que se pueda entender el inconveniente.
-* Posee terminales con buena calidad de pantalla, en otras palabras, los caracteres son más legibles.
-* Basado exclusivamente en el lenguaje de ESPAÑOL
+#  _You aren’t gonna need it (YAGNI)_
+Este principio va de la mano con el principio KISS, y nos advierte sobre escribir código de la forma más general, para «anticipar cambios futuros» , la intención es buena, pero en la mayoría de los casos suele ser código inútil.
 
 ***
