@@ -31,12 +31,12 @@
 
 #  _ACERCA DE_
 ### CREADORES: 
-### *NOMBRE: ESTACIO JEFERSON
-### *EMAIL: jestacios@est.ups.edu.ec 
-### *NOMBRE: NAVAS JEFRY 
-### *EMAIL: jnavass@est.ups.edu.ec
-### *NOMBRE: YUNGA JOEL 
-### *EMAIL: jyungap1@est.ups.edu.ec
+### * NOMBRE: ESTACIO JEFERSON
+### * EMAIL: jestacios@est.ups.edu.ec 
+### * NOMBRE: NAVAS JEFRY 
+### * EMAIL: jnavass@est.ups.edu.ec
+### * NOMBRE: YUNGA JOEL 
+### * EMAIL: jyungap1@est.ups.edu.ec
 ***
 
 #  _LICENCIA_
